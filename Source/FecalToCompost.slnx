@@ -6,4 +6,16 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="FecalToCompost/FecalToCompost.csproj" />
+  <Folder Name="/XML/Defs/ThingDefs_Buildings/">
+    <File Path="../Defs/ThingDefs_Buildings/Buildings.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/Defs/WorkGiverDefs/">
+    <File Path="../Defs/WorkGiverDefs/WorkGivers.xml" />
+  </Folder>
+  <Folder Name="/XML/Defs/JobDefs/">
+    <File Path="../Defs/JobDefs/Jobs_Work.xml" />
+  </Folder>
 </Solution>

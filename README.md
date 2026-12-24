@@ -1,13 +1,13 @@
 # [Septic Tank (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2385310448)
 
-![Image](https://i.imgur.com/buuPQel.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of BrokenValkyries mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=1179785659
 
-![Image](https://i.imgur.com/pufA0kM.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.imgur.com/Z4GOv8H.png)
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
 This is an addon for Rainbeau FF and Dubs Bad Hygiene.
 
@@ -32,13 +32,13 @@ The mod does not touch the code of either mod, and only add new building and rec
 
 This mod was able to exist thanks to Rainbeau mod source code and decompiling of Dubs HCH heating mod. Septic tank is recolor of the old Dubs water heater, because I am terrible at art.
 
-![Image](https://i.imgur.com/PwoNOj4.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
 -  See if the the error persists if you just have this mod and its requirements active.
 -  If not, try adding your other mods until it happens again.
--  Post your error-log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) or the standalone [Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) and command Ctrl+F12
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
 -  For best support, please use the Discord-channel for error-reporting.
 -  Do not report errors by making a discussion-thread, I get no notification of that.
 -  If you have the solution for a problem, please post it to the GitHub repository.
@@ -46,4 +46,4 @@ This mod was able to exist thanks to Rainbeau mod source code and decompiling of
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/SepticTank?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2385310448) | tags:  waste management
+[![Image](https://img.shields.io/github/v/release/emipa606/SepticTank?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2385310448) | waste management

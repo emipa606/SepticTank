@@ -13,49 +13,46 @@ public class Building_SepticTank : Building
 
     private float Pcnt => GetSewage() / 960;
 
-    public override IEnumerable<FloatMenuOption> GetFloatMenuOptions(Pawn myPawn)
+    public override IEnumerable<FloatMenuOption> GetFloatMenuOptions(Pawn selPawn)
     {
         var list = new List<FloatMenuOption>();
+        FloatMenuOption item;
+        if (!selPawn.CanReserve(this))
         {
-            if (!myPawn.CanReserve(this))
+            item = new FloatMenuOption("CannotUseReserved".Translate(), null);
+            return new List<FloatMenuOption>
             {
-                var item = new FloatMenuOption("CannotUseReserved", null);
-                return new List<FloatMenuOption>
-                {
-                    item
-                };
-            }
+                item
+            };
+        }
 
-            if (!myPawn.CanReach(this, PathEndMode.Touch, Danger.Some))
+        if (!selPawn.CanReach(this, PathEndMode.Touch, Danger.Some))
+        {
+            item = new FloatMenuOption("CannotUseNoPath".Translate(), null);
+            return new List<FloatMenuOption>
             {
-                var item = new FloatMenuOption("CannotUseNoPath", null);
-                return new List<FloatMenuOption>
-                {
-                    item
-                };
-            }
+                item
+            };
+        }
 
-            if (GetSewage() >= 80)
+        if (GetSewage() >= 80)
+        {
+            list.Add(new FloatMenuOption("SeTa.EmptySewage".Translate(), action));
+            return list;
+
+            void action()
             {
-                list.Add(new FloatMenuOption("Empty Sewage", action));
-                return list;
-
-                void action()
-                {
-                    var job1 = new Job(DefDatabase<JobDef>.GetNamed("emptySewage"), this);
-                    myPawn.jobs.TryTakeOrderedJob(job1);
-                    myPawn.Reserve(this, job1);
-                }
-            }
-
-            {
-                var item = new FloatMenuOption("NotEnoughSewer", null);
-                return new List<FloatMenuOption>
-                {
-                    item
-                };
+                var job1 = new Job(DefDatabase<JobDef>.GetNamed("emptySewage"), this);
+                selPawn.jobs.TryTakeOrderedJob(job1);
+                selPawn.Reserve(this, job1);
             }
         }
+
+        item = new FloatMenuOption("SeTa.NotEnoughSewer".Translate(), null);
+        return new List<FloatMenuOption>
+        {
+            item
+        };
     }
 
     protected override void Tick()
